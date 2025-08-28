@@ -1,0 +1,1 @@
+cargo run --release -- "/home/ubuntu/CEN24_W1_4555353.pdf"
